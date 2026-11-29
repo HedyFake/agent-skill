@@ -321,7 +321,6 @@ Simpan ke `notes/report.md`.
 
 ## §10 — Aturan eksekusi (ringkas, wajib dipatuhi)
 
-1. **Gate §0 wajib** — tanpa otorisasi, tidak ada perintah.
 2. **Berurutan** — jangan lompat fase. Setiap fase selesai, tunjukkan ringkasan
    ke pengguna.
 3. **Rate limit** — default ≤ 50 req/s; turunkan jika program ketat atau
